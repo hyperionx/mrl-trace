@@ -1,0 +1,35 @@
+{
+  "description": "Instructions for preparing the independent mesoporous-silica measurements. No third-party measurements are distributed.",
+  "doi": "10.5258/SOTON/D2975",
+  "worksheet": "Figure8",
+  "column_pairs": [
+    [
+      "A",
+      "B"
+    ],
+    [
+      "D",
+      "E"
+    ],
+    [
+      "H",
+      "I"
+    ],
+    [
+      "K",
+      "L"
+    ],
+    [
+      "N",
+      "O"
+    ]
+  ],
+  "porosity_percent": [
+    7.1,
+    27.1,
+    34.5,
+    41.8,
+    45.3
+  ],
+  "cache": "~/.cache/mrl-trace/external_mesoporous.npz"
+}

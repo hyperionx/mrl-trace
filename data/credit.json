@@ -1,0 +1,6 @@
+{
+  "description": "Closed-loop role-swap results.",
+  "rows": 320,
+  "unit": "one run under one kernel, timing, and role assignment",
+  "allow_pickle": false
+}

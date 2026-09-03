@@ -1,0 +1,10 @@
+{
+  "description": "Multilayer reward-modulated learning results.",
+  "rows": 60,
+  "conditions": [
+    "dfa_dist",
+    "dfa_homeo_dist",
+    "no_trace_homeo_dist"
+  ],
+  "allow_pickle": false
+}

@@ -1,0 +1,47 @@
+{
+  "description": "Measured silicon-oxide relaxations, accepted fits, sensitivity fits, and profile-likelihood intervals.",
+  "runs": [
+    "545",
+    "546",
+    "547",
+    "548",
+    "549",
+    "550",
+    "551",
+    "553",
+    "554",
+    "555"
+  ],
+  "accepted_runs": [
+    "545",
+    "546",
+    "547",
+    "548",
+    "549",
+    "550",
+    "551",
+    "553",
+    "555"
+  ],
+  "screened_run": "554",
+  "windows_s": [
+    20.0,
+    30.0,
+    60.0,
+    120.0,
+    160.0,
+    226.0
+  ],
+  "conventions": [
+    "full_duration_floor",
+    "free_floor",
+    "window_tail_floor"
+  ],
+  "units": {
+    "time": "s",
+    "current": "A",
+    "tau": "s",
+    "beta": "dimensionless"
+  },
+  "allow_pickle": false
+}
