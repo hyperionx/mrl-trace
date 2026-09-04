@@ -28,3 +28,7 @@ def test_notebooks_are_executed():
         assert code
         assert all(cell.execution_count is not None for cell in code)
         assert any(cell.outputs for cell in code)
+        figure_cells = [cell for cell in code if "display(fig)" in cell.source]
+        assert figure_cells
+        for cell in figure_cells:
+            assert any("image/png" in output.get("data", {}) for output in cell.outputs)
